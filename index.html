@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CanLink – Cansojong Local Access and Network Link</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="login"><div class="lc"><div class="lw"><img class="seal" src="assets/seal.jpg" alt="Barangay Cansojong official seal"><img class="cl" src="assets/canlink-logo.png" alt="CanLink – Cansojong Local Access and Network Link"></div>
+<input id="u" placeholder="Username or mobile number" autocomplete="username" aria-label="Username or mobile number"><input id="p" type="password" placeholder="Password" autocomplete="current-password" aria-label="Password"><div class="err" id="err" role="alert"></div>
+<button class="btn w" id="in">Log in</button><div style="margin:10px 0;color:var(--muted);font-size:.8rem">or</div><button class="btn o w" id="gu">Continue as guest</button>
+<p class="pt">In partnership with Brgy. Cansojong (Official)<br>Talisay City, Cebu</p></div></section>
+<div id="app">
+<aside id="side"><div class="logo"><div class="lw"><img class="seal" src="assets/seal.jpg" alt="Barangay Cansojong official seal"><img class="cl" src="assets/canlink-logo.png" alt="CanLink – Cansojong Local Access and Network Link"></div></div><nav id="nav"></nav><div class="pt2">In partnership with<br><b>Brgy. Cansojong (Official)</b><br>Talisay City, Cebu</div></aside>
+<div class="wrap"><div class="top"><button class="ib" id="menu" aria-label="Open menu"></button><div class="sr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg><input id="q" type="search" placeholder="Search announcements" aria-label="Search announcements"></div>
+<button class="ib" data-v="news" aria-label="Notifications" id="bell"></button><button class="ib" data-v="help" aria-label="Help chat" id="chat"></button><button class="user" data-v="profile"><div><b id="un"></b><small id="ut"></small></div><span class="av" id="av"></span></button></div>
+<div class="main" id="main"></div></div></div>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
